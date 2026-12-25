@@ -17,16 +17,18 @@ He founded [Digitnaut](https://www.digitnaut.com/) and [TechRytr](https://www.te
 
 ## Publications and Featured Guides
 
-- **Digitnaut** ([digitnaut.com](https://www.digitnaut.com/)) — Tech news, hardware reviews, PC performance guides, and troubleshooting tutorials
+- **Digitnaut** ([digitnaut.com](https://www.digitnaut.com/)) - Tech news, hardware reviews, PC performance guides, and troubleshooting tutorials
   - [Can You Mix DDR4 and DDR5 RAM? Hardware Facts and Cost Guide](https://www.digitnaut.com/2026/12/can-you-mix-ddr4-and-ddr5-ram.html)
   - [How to Fix DPC Latency Spikes in Windows 11 (nvlddmkm.sys and ACPI.sys)](https://www.digitnaut.com/2026/11/how-to-fix-dpc-latency-spikes-windows-11.html)
   - [How to Free Up RAM on PC: 7 Practical Fixes for Windows 11](https://www.digitnaut.com/2026/11/how-to-free-up-ram-on-pc.html)
-- **TechRytr** ([techrytr.in](https://www.techrytr.in/)) — Android, web development, and consumer technology coverage
+- **TechRytr** ([techrytr.in](https://www.techrytr.in/)) - Android, web development, and everyday software guides
 
 ## Verified Identity and Handles
 
 - Primary Website: [digitnaut.com](https://www.digitnaut.com/)
 - Tech Publication: [techrytr.in](https://www.techrytr.in/)
+- Quora Space: [digitnaut.quora.com](https://digitnaut.quora.com/)
 - X Handle: `@Gnaneshwar_GG`
 - YouTube Handle: `@GnaneshwarGaddam`
 - LinkedIn / Quora / YourStory: Gnaneshwar Gaddam
+- Reference Files: [Author Biography (BIO.md)](BIO.md) | [Publications Index (PROJECTS.md)](PROJECTS.md)
