@@ -32,3 +32,8 @@ He founded [Digitnaut](https://www.digitnaut.com/) and [TechRytr](https://www.te
 - YouTube Handle: `@GnaneshwarGaddam`
 - LinkedIn / Quora / YourStory: Gnaneshwar Gaddam
 - Reference Files: [Author Biography (BIO.md)](BIO.md) | [Publications Index (PROJECTS.md)](PROJECTS.md)
+
+## Diagnostic Tools and Utilities
+
+- **[PC RAM Compatibility & Windows 11 Diagnostic Tool](https://gnaneshwarg.github.io/pc-upgrade-checker/)** ([Source](https://github.com/GnaneshwarG/pc-upgrade-checker)) — Browser-based DDR4 vs. DDR5 slot compatibility checker and PowerShell command builder linked to Digitnaut troubleshooting guides.
+- **[Windows 11 RAM Generation Check](https://github.com/GnaneshwarG/windows-11-ram-generation-check)** — PowerShell script using `Win32_PhysicalMemory` and `SMBIOSMemoryType` codes (`26` for DDR4, `34` for DDR5) to verify installed memory modules.
